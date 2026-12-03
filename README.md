@@ -13,7 +13,7 @@ Equipes de atendimento recebem, no mesmo canal, dúvidas de naturezas muito dife
 ## A solução
 
 Uma arquitetura **multiagente**, em que cada agente tem uma responsabilidade bem definida:
-
+a
 | Agente | Responsabilidade | Destaque |
 |---|---|---|
 | **Orquestrador** | Classifica a intenção da mensagem (TÉCNICO, COMERCIAL, FINANCEIRO ou fora do escopo) | Temperatura baixa (0.1) para classificação determinística |
