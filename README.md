@@ -1,4 +1,4 @@
-# Atendimento Inteligente Multiagente com n8n + Google Gemini
+# Atendimento Inteligente Multiagente com n8n + Google Gemini.
 
 > Um sistema de atendimento ao cliente em que **um agente orquestrador faz a triagem** e encaminha cada mensagem para o **especialista certo** (Técnico, Comercial ou Financeiro). Uma etapa final de **revisão de qualidade** garante respostas claras, profissionais e consistentes.
 
