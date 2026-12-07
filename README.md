@@ -100,7 +100,6 @@ Na primeira versão, uma pergunta fora do escopo (por exemplo, *"gere uma planta
 └── workflow/
     └── multi-agent-support.workflow.ts   # definição do fluxo (SDK do n8n)
 ```
-
 ## Autora
 
 **Adrielli Rodrigues**
@@ -109,5 +108,4 @@ Na primeira versão, uma pergunta fora do escopo (por exemplo, *"gere uma planta
 Projeto desenvolvido durante o bootcamp *AI for All*.
 
 ## Licença
-
 MIT
